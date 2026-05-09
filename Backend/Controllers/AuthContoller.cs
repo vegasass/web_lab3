@@ -99,7 +99,7 @@ namespace Backend.Controllers
 
             Response.Cookies.Delete("oidc_state");
 
-            return Redirect("http://localhost:5500/lab3/Frontend/index.html");
+            return Redirect("http://127.0.0.1:5500/lab3/Frontend/index.html");
 
         }
 

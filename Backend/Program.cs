@@ -10,6 +10,8 @@ builder.Services.AddHttpClient();
 
 builder.Services.AddScoped<CasdoorService>();
 builder.Services.AddScoped<JwtValidator>();
+builder.Services.AddSingleton<WebSocketSessionManager>();
+builder.Services.AddHostedService<BinanceService>();
 
 builder.Services.AddCors(options =>
 {
@@ -40,6 +42,8 @@ app.UseHttpsRedirection();
 app.UseAuthorization();
 
 app.UseCors("FrontendCors");
+
+app.UseWebSockets();    
 
 app.MapControllers();
 

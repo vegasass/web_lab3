@@ -2,25 +2,44 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Lab 3 OIDC</title>
+    <title>Lab 4</title>
 </head>
 <body>
-    <h1>Лабораторна робота 3</h1>
+    <h1>Лабораторна робота 4</h1>
     <h2>Бражник Владислав КП-31</h2>
-
-    <p>
-        Frontend: JavaScript<br>
-        Backend: C# ASP.NET<br>
-        IAM: Casdoor<br>
-    </p>
 
     <button id="loginBtn">Login через Casdoor</button>
     <button id="userInfoBtn">Get User Info</button>
     <button id="clearBtn">Clear</button>
 
+    <h3>WebSocket Binance</h3>
+
+    <button id="websocketBtn">Підключитись до WebSocket</button>
+    <button id="disconnectWebsocketBtn">Відключитись від WebSocket</button>
+
+    <form id="websocketForm">
+        <p>Введіть символи:</p>
+        <textarea id="websocketTextArea">btcusdt,ethusdt</textarea>
+    </form>
+
+    <p class="websocketResult" id="websocketResult">WebSocket не підключений</p>
+    
+    <table border="1" cellpadding="8">
+        <thead>
+            <tr>
+                <th>Символ</th>
+                <th>Ціна</th>
+                <th>Час</th>
+            </tr>
+        </thead>
+        <tbody id="priceTableBody">
+        </tbody>
+    </table>
+
     <h3>Result:</h3>
     <pre id="result"></pre>
 
+    <script src="https://cdn.jsdelivr.net/npm/protobufjs@7/dist/protobuf.min.js"></script>
     <script src="main.js"></script>
 </body>
 </html>
